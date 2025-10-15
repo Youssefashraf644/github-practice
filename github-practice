@@ -1,0 +1,52 @@
+
+mkdir github-practice
+cd github-practice
+
+# Initialize git
+git init
+
+# Create README.md
+cat > README.md <<'EOF'
+# GitHub Practice Project
+
+
+# Stage & commit
+git add README.md
+git commit -m "Initial commit: add README"
+
+# Add remote and push to GitHub
+git remote add origin https://github.com/<your-username>/github-practice.git
+git branch -M main
+git push -u origin main
+# Create and switch to feature branch
+git checkout -b feature/update-readme
+
+
+cat >> README.md <<'EOF'
+
+
+
+git add README.md
+
+
+
+cat >> README.md <<'EOF'
+
+
+
+git add README.md
+
+
+
+cat > demo.py <<'EOF'
+# demo.py
+def main():
+    name = input("What's your name? ")
+    print(f"Hello, {name}! This is a demo script.")
+
+if __name__ == "__main__":
+    main()
+EOF
+
+git add demo.py
+git commit -m "Add interactive demo.py script"
